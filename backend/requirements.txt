@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+langchain
+simpy
+celery
+redis
+websockets
